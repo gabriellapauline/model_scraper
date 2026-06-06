@@ -1,0 +1,10 @@
+BASE_URL = "https://www.models.com"
+CDN_BASE = "https://i.mdel.net/i/db"
+RATE_LIMIT_DELAY = 1.5
+MAX_RETRIES = 3
+DEFAULT_WORK_TYPES = ["editorial", "lookbook"]
+MIN_IMAGES_PER_WORK = 3
+MAX_WORKS_PER_MODEL = 5
+DEFAULT_FOLDER_ID = "17SeBReBYyc04LUrI1qjRk_jW9Cb3aFZQ"
+DEFAULT_CREDENTIALS_PATH = "/Users/gabriella/Downloads/OAuth Client ID for Pauline Automation.json"
+DEFAULT_QUALITY = "800w"

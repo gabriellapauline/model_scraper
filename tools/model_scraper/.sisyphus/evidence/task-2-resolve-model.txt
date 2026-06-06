@@ -1,0 +1,33 @@
+/Users/gabriella/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+=== Task 2: Resolve Model — All 4 Target Models ===
+
+Input name:     Jiahui Zhang
+Slug:           jiahui-zhang
+Canonical name: Jiahui Zhang
+Agency:         Elite New York City
+Work counts:    {'all': 171, 'advertising': 17, 'editorial': 28, 'magazine covers': 8, 'shows': 88, 'social media': 6, 'lookbook': 6, 'other': 18}
+  ✓ All fields valid
+
+Input name:     Chen Yang
+Slug:           chen-yang
+Canonical name: Chen Yang
+Agency:         DNA Models
+Work counts:    {'all': 67, 'advertising': 6, 'editorial': 8, 'magazine covers': 1, 'shows': 45, 'lookbook': 3, 'other': 4}
+  ✓ All fields valid
+
+Input name:     Miao Ziyi
+Slug:           miao-ziyi
+Canonical name: Miao Ziyi
+Agency:         Next Paris
+Work counts:    {'all': 66, 'advertising': 3, 'editorial': 12, 'magazine covers': 2, 'shows': 42, 'social media': 2, 'lookbook': 3, 'other': 2}
+  ✓ All fields valid
+
+Input name:     Shanruo Zhang
+Slug:           shanruo-zhang
+Canonical name: Shanruo Zhang
+Agency:         Women Management
+Work counts:    {'all': 24, 'advertising': 1, 'magazine covers': 1, 'shows': 22}
+  ✓ All fields valid
+
+ALL MODELS RESOLVE SUCCESSFULLY
